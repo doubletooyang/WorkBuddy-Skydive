@@ -1,0 +1,12 @@
+{
+  "defaultMode": "act",
+  "micMode": "vad",
+  "ttsEnabled": true,
+  "confirmHighRisk": true,
+  "preActionHighlightMs": 450,
+  "doubleEscWindowMs": 480,
+  "mouseTakeoverThresholdPx": 55,
+  "excludeOverlayFromCapture": true,
+  "maxSomElements": 60,
+  "captureMaxWidth": 1440
+}

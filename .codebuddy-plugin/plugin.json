@@ -1,0 +1,19 @@
+{
+  "name": "workbuddy-skydive",
+  "version": "0.1.0",
+  "description": "OpenAI Skydive-style real-time voice + Computer Use plugin for WorkBuddy on Windows: offline SenseVoice ASR + Silero VAD, click-through screen annotation overlay, Guide/Act dual modes, high-risk confirmation, and instant takeover.",
+  "author": {
+    "name": "doubletooyang"
+  },
+  "license": "MIT",
+  "keywords": [
+    "workbuddy",
+    "codebuddy",
+    "skydive",
+    "computer-use",
+    "voice-control",
+    "overlay",
+    "mcp",
+    "windows"
+  ]
+}
